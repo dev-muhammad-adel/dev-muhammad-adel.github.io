@@ -7,7 +7,7 @@ type Props = { shot: ShotT; tint: [string, string] };
 export function Shot({ shot, tint }: Props) {
   const style = { "--t1": tint[0], "--t2": tint[1] } as React.CSSProperties;
   return (
-    <figure className={`shot shot-${shot.kind}`} style={style}>
+    <figure className={`shot shot-${shot.kind}${shot.src ? " has-img" : ""}`} style={style}>
       <div className="frame">
         {shot.kind === "browser" && (
           <div className="chrome" aria-hidden>

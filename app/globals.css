@@ -182,3 +182,9 @@ ul, ol { margin: 0; padding: 0; }
 .strip-scroll img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .strip figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
 @media (max-width: 900px) { .strip-scroll img { width: 1300px; max-width: none; } }
+
+/* Real screenshots: show the whole image, never crop. The frame takes the image's own proportions. */
+.has-img .screen { aspect-ratio: auto; background: var(--chip); }
+.has-img .screen img { height: auto; max-height: 72vh; object-fit: contain; object-position: center; }
+.shot-phone.has-img .screen img { max-height: none; }
+.shot-browser.has-img { width: min(600px, 84vw); }
