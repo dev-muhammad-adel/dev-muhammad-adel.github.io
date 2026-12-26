@@ -97,7 +97,7 @@ ul, ol { margin: 0; padding: 0; }
 @media (max-width: 860px) { .project-body { grid-template-columns: minmax(0, 1fr); gap: 18px; } }
 
 /* gallery */
-.gallery { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 24px 2px 20px; margin: 4px 0 16px; align-items: flex-end; scrollbar-width: thin; }
+.gallery { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 24px 2px 20px; margin: 4px 0 16px; align-items: flex-start; scrollbar-width: thin; }
 .gallery > * { scroll-snap-align: start; flex: none; }
 .shot { margin: 0; }
 .shot figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
