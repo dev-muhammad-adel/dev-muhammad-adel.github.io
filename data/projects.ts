@@ -75,7 +75,10 @@ export const featured: Project[] = [
       "Later evolved into a modular Rust architecture with reusable UI and rendering components and a browser-based preview.",
     ],
     stack: ["React", "TypeScript", "C++", "Node.js N-API", "Rust", "Dioxus", "Cairo", "Linux DRM/KMS"],
-    links: [{ label: "Source on GitHub", href: "https://github.com/dev-muhammad-adel/react-drm-for-touchbar" }],
+    links: [
+      { label: "Source on GitHub", href: "https://github.com/dev-muhammad-adel/react-drm-for-touchbar" },
+      { label: "Reddit post on r/linux_on_mac", href: "https://www.reddit.com/r/linux_on_mac/s/vqXouRcCxe" },
+    ],
     shotsNote: "Real frames from the same Cairo renderer that draws the physical Touch Bar.",
     shots: [
       { label: "Home with media playing", kind: "strip", src: "/shots/react-drm-for-touchbar/home-media-playing.png" },
