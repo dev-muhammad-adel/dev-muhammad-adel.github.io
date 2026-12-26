@@ -1,5 +1,6 @@
 import type { Shot as ShotT } from "@/data/projects";
 import { asset } from "@/lib";
+import { imageSize } from "@/image-size";
 
 type Props = { shot: ShotT; tint: [string, string] };
 
@@ -18,7 +19,7 @@ export function Shot({ shot, tint }: Props) {
         <div className="screen">
           {shot.src ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={asset(shot.src)} alt={shot.label} loading="lazy" />
+            <img src={asset(shot.src)} alt={shot.label} loading="lazy" {...imageSize(shot.src)} />
           ) : (
             <Placeholder kind={shot.kind} />
           )}
