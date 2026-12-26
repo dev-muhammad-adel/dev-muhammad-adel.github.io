@@ -25,6 +25,8 @@ npm run build   # static site in ./out
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes `out/` to GitHub Pages
-(Settings → Pages → Source: GitHub Actions). If the repository is not `<user>.github.io`, set
-`NEXT_PUBLIC_BASE_PATH=/<repo-name>` for the build step.
+The live site is served from the `gh-pages` branch (Settings → Pages → Deploy from a branch → `gh-pages` / root).
+To update it, run `npm run build`, then commit the contents of `out/` (plus an empty `.nojekyll`) to `gh-pages`.
+
+`.github/workflows/deploy.yml` can do this automatically instead: set Pages to "GitHub Actions" and add a
+`push` trigger for `main`.

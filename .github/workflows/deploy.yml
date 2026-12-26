@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Manual for now: the site is served from the gh-pages branch (Settings > Pages > Deploy from a branch).
+# Switch Pages to "GitHub Actions" and add the push trigger back to deploy from main automatically.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
