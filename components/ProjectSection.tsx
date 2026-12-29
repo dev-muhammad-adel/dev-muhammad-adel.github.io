@@ -1,5 +1,6 @@
 import type { Access, Project } from "@/data/projects";
 import { Shot } from "./Shot";
+import { Swiper } from "./Swiper";
 import { asset } from "@/lib";
 
 const accessLabel: Record<Access, string> = {
@@ -48,11 +49,11 @@ export function ProjectSection({ p, index }: { p: Project; index: number }) {
           ))}
         </div>
       ) : p.shots.length > 0 && (
-        <div className={`gallery ${index % 2 ? "alt" : ""}`} role="region" aria-label={`${p.name} screenshots`} tabIndex={0}>
+        <Swiper label={`${p.name} screenshots`} captions={p.shots.map((s) => s.label)}>
           {p.shots.map((s) => (
             <Shot key={s.label} shot={s} tint={p.tint} />
           ))}
-        </div>
+        </Swiper>
       )}
 
       <div className="project-body">

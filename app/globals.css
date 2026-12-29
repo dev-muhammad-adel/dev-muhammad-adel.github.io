@@ -188,3 +188,51 @@ ul, ol { margin: 0; padding: 0; }
 .has-img .screen img { height: auto; max-height: 72vh; object-fit: contain; object-position: center; }
 .shot-phone.has-img .screen img { max-height: none; }
 .shot-browser.has-img { width: min(600px, 84vw); }
+
+/* Screenshot swiper: one screenshot at a time, whole and centered on a soft stage. */
+.swiper { --stage-h: clamp(360px, 66vh, 620px); margin: 26px 0 20px; }
+.sw-stage { position: relative; border-radius: 22px; background: radial-gradient(120% 90% at 50% 0%, var(--chip), var(--bg-2) 70%); border: 1px solid var(--line); overflow: hidden; }
+.sw-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.sw-track::-webkit-scrollbar { display: none; }
+.sw-track:focus-visible { outline: 3px solid var(--coral); outline-offset: -3px; border-radius: 22px; }
+.sw-slide { flex: 0 0 100%; height: var(--stage-h); display: flex; align-items: center; justify-content: center; padding: 28px 72px; scroll-snap-align: center; scroll-snap-stop: always; }
+.swiper .shot { display: flex; flex-direction: column; align-items: center; max-width: 100%; max-height: 100%; width: auto; }
+.swiper .shot figcaption { display: none; }
+.swiper .frame { max-width: 100%; }
+.swiper .has-img .screen img { width: auto; height: auto; max-width: 100%; }
+.swiper .shot-browser.has-img .screen img { max-height: calc(var(--stage-h) - 56px - 30px); }
+.swiper .shot-phone.has-img .screen img { max-height: calc(var(--stage-h) - 56px - 20px); }
+.swiper .shot-phone .screen { border-radius: 22px; }
+.swiper .shot:not(.has-img).shot-browser { width: min(640px, 100%); }
+.swiper .shot:not(.has-img).shot-phone { width: auto; height: calc(var(--stage-h) - 56px); aspect-ratio: 9 / 19.5; }
+.swiper .shot:not(.has-img) .frame { width: 100%; }
+
+.sw-arrow { position: absolute; top: 50%; translate: 0 -50%; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); display: grid; place-items: center; cursor: pointer; box-shadow: 0 8px 22px -12px rgba(0, 40, 30, 0.5); transition: background .15s, opacity .15s, scale .15s; }
+.sw-arrow svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.sw-arrow:hover:not(:disabled) { background: var(--lime); color: var(--green-2); scale: 1.06; }
+.sw-arrow:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+.sw-arrow:disabled { opacity: 0; pointer-events: none; }
+.sw-prev { left: 14px; }
+.sw-next { right: 14px; }
+
+.sw-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; margin-top: 12px; flex-wrap: wrap; }
+.sw-caption { margin: 0; color: var(--muted); font-size: 15px; min-height: 1.5em; }
+.sw-nav { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+.sw-dots { display: flex; gap: 2px; }
+.sw-dots button { width: 22px; height: 28px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.sw-dots button::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: var(--line); transition: width .2s, background .2s; }
+.sw-dots button.on::before { width: 22px; background: var(--green); }
+.sw-dots button:focus-visible { outline: 2px solid var(--coral); border-radius: 6px; }
+.sw-count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 3.2em; text-align: end; }
+
+@media (max-width: 700px) {
+  .swiper { --stage-h: min(72vh, 540px); }
+  .sw-stage { border-radius: 18px; }
+  .sw-slide { padding: 20px 14px; }
+  .swiper .shot-browser.has-img .screen img { max-height: calc(var(--stage-h) - 40px - 30px); }
+  .swiper .shot-phone.has-img .screen img { max-height: calc(var(--stage-h) - 40px - 20px); }
+  .sw-arrow { display: none; }
+  .sw-bar { flex-direction: column; align-items: stretch; }
+  .sw-nav { margin-left: 0; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) { .sw-arrow, .sw-dots button::before { transition: none; } }
