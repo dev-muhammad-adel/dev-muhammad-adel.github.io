@@ -237,3 +237,4 @@ ul, ol { margin: 0; padding: 0; }
   .sw-nav { margin-left: 0; justify-content: space-between; }
 }
 @media (prefers-reduced-motion: reduce) { .sw-arrow, .sw-dots button::before { transition: none; } }
+.has-img .notch { display: none; }
