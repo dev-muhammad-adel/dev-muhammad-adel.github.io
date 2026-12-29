@@ -227,7 +227,7 @@ ul, ol { margin: 0; padding: 0; }
 .sw-count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 3.2em; text-align: end; }
 
 @media (max-width: 700px) {
-  .swiper { --stage-h: min(72vh, 540px); }
+  .swiper { --stage-h: min(66vh, 470px); }
   .sw-stage { border-radius: 18px; }
   .sw-slide { padding: 20px 14px; }
   .swiper .shot-browser { --img-h: calc(var(--stage-h) - 40px - 30px); }
