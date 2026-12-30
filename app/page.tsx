@@ -56,7 +56,7 @@ export default function Home() {
                 </a>
               </p>
             </div>
-            <ParticlePortrait src="/portrait/portrait.webp" focus={FACE} color={TINT} className="hero-portrait" alt={profile.name} />
+            <ParticlePortrait src="/portrait/portrait-centered.webp" focus={FACE} color={TINT} className="hero-portrait" alt={profile.name} />
           </div>
           <div className="wrap facts">
             <div>
