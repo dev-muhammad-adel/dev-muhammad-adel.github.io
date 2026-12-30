@@ -47,7 +47,7 @@ export default function ParticlePortrait({ src, columns, focus, radius = 0.2, co
   return (
     <div className={className} style={{ position: 'relative' }}>
       <canvas ref={canvasRef} role="img" aria-label={alt} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', touchAction: 'pan-y', display: 'block' }} />
-      <div ref={scanRef} aria-hidden="true" style={{ position: 'absolute', left: '-6%', right: '-6%', top: 0, height: 1, opacity: 0, pointerEvents: 'none', background: 'linear-gradient(90deg, transparent, rgba(230,245,200,0.9) 20%, rgba(230,245,200,0.9) 80%, transparent)' }} />
+      <div ref={scanRef} aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 1, opacity: 0, pointerEvents: 'none', background: 'linear-gradient(90deg, transparent, rgba(230,245,200,0.9) 20%, rgba(230,245,200,0.9) 80%, transparent)' }} />
       <noscript>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} alt={alt} style={fill} />
