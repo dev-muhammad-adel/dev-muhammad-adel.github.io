@@ -54,6 +54,8 @@ ul, ol { margin: 0; padding: 0; }
 .btn:hover { border-color: var(--lime); }
 .btn.primary { background: var(--lime); color: var(--green-2); border-color: var(--lime); }
 .hero-art { width: 100%; height: auto; display: block; }
+.hero-portrait { width: 100%; aspect-ratio: 717 / 678; }
+@media (max-width: 860px) { .hero-portrait { max-width: 520px; margin: 0 auto; } }
 .art-label { fill: var(--lime-white); font-size: 13px; opacity: 0.75; font-family: var(--font-body); }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 44px; border-top: 1px solid rgba(230, 245, 200, 0.25); }
 .facts > div { padding: 18px 18px 0 0; }

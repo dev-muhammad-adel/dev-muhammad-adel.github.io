@@ -1,7 +1,11 @@
-import { HeroArt } from "@/components/HeroArt";
+import ParticlePortrait from "@/components/ParticlePortrait";
 import { OpenSourceCard, ProjectSection } from "@/components/ProjectSection";
 import { education, experience, profile, skills } from "@/data/profile";
 import { featured, more, openSource } from "@/data/projects";
+
+// Face area of the portrait (0..1 image coordinates), drawn with more particles
+const FACE = { x: 0.364, y: 0.271, rx: 0.168, ry: 0.237 };
+const TINT: [number, number, number] = [0.92, 0.97, 0.82];
 
 const nav = [
   { href: "#work", label: "Work" },
@@ -52,7 +56,7 @@ export default function Home() {
                 </a>
               </p>
             </div>
-            <HeroArt />
+            <ParticlePortrait src="/portrait/portrait.webp" focus={FACE} color={TINT} className="hero-portrait" alt={profile.name} />
           </div>
           <div className="wrap facts">
             <div>
