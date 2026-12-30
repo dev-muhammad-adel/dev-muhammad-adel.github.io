@@ -216,10 +216,10 @@ export default function ParticlePortrait({ src, columns, focus, radius = 0.17, c
       <canvas ref={canvasRef} role="img" aria-label={alt} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', touchAction: 'pan-y', display: 'block' }} />
       <noscript>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={alt} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain' }} />
+        <img src={src} alt={alt} style={{ position: 'absolute', inset: '3%', width: '94%', height: '94%', objectFit: 'contain' }} />
       </noscript>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img ref={imgRef} src={src} alt={alt} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', display: 'none' }} />
+      <img ref={imgRef} src={src} alt={alt} style={{ position: 'absolute', inset: '3%', width: '94%', height: '94%', objectFit: 'contain', display: 'none' }} />
     </div>
   );
 }
