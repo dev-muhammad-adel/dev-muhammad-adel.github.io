@@ -4,7 +4,7 @@ import { education, experience, profile, skills } from "@/data/profile";
 import { featured, more, openSource } from "@/data/projects";
 
 // Face area of the portrait (0..1 image coordinates), drawn with more particles
-const FACE = { x: 0.456, y: 0.271, rx: 0.144, ry: 0.237 };
+const FACE = { x: 0.431, y: 0.278, rx: 0.174, ry: 0.254 };
 const TINT: [number, number, number] = [0.92, 0.97, 0.82];
 
 const nav = [
@@ -56,7 +56,7 @@ export default function Home() {
                 </a>
               </p>
             </div>
-            <ParticlePortrait src="/portrait/portrait-centered.webp" focus={FACE} color={TINT} className="hero-portrait" alt={profile.name} />
+            <ParticlePortrait src="/portrait/portrait-balanced.webp" focus={FACE} color={TINT} className="hero-portrait" alt={profile.name} />
           </div>
           <div className="wrap facts">
             <div>
