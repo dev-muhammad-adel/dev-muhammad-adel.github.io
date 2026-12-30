@@ -54,10 +54,10 @@ ul, ol { margin: 0; padding: 0; }
 .btn:hover { border-color: var(--lime); }
 .btn.primary { background: var(--lime); color: var(--green-2); border-color: var(--lime); }
 .hero-art { width: 100%; height: auto; display: block; }
-.hero-portrait { width: 108%; margin-inline: -4%; aspect-ratio: 839 / 678; }
+.hero-portrait { width: 118%; margin-inline: -9%; aspect-ratio: 839 / 678; }
 @media (min-width: 861px) { .hero-in:has(.hero-portrait) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); } }
-@media (max-width: 860px) { .hero-portrait { width: 100%; max-width: 620px; margin-inline: auto; } }
-@media (max-width: 600px) { .hero-portrait { width: 112%; max-width: none; margin-inline: -6%; } }
+@media (max-width: 860px) { .hero-portrait { width: 110%; max-width: 680px; margin-inline: auto; } }
+@media (max-width: 600px) { .hero-portrait { width: 136%; max-width: none; margin-inline: -18%; } }
 .art-label { fill: var(--lime-white); font-size: 13px; opacity: 0.75; font-family: var(--font-body); }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 44px; border-top: 1px solid rgba(230, 245, 200, 0.25); }
 .facts > div { padding: 18px 18px 0 0; }
